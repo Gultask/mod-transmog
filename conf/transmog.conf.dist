@@ -331,3 +331,34 @@ Transmogrification.PetSpellId = 200100
 
 #
 ###################################################################################################
+
+###################################################################################################
+#    SHAPESHIFT TRANSMOG
+###################################################################################################
+#
+#    ShapeshiftTransmog.Enable
+#        Description: Enables/Disables shapeshift transmog feature.
+#                     When enabled, druids can change the appearance of their shapeshift forms.
+#        Default:     1
+#
+#    ShapeshiftTransmog.NpcEntry
+#        Description: The creature entry of the shapeshift transmog NPC.
+#        Default:     190020
+#
+#    ShapeshiftTransmog.NpcText
+#        Description: The npc_text entry for the shapeshift transmog NPC gossip.
+#        Default:     601090
+#
+#    ShapeshiftTransmog.ItemsPerPage
+#        Description: Number of display options shown per page in the gossip menu.
+#        Default:     15
+#        Range:       5-20
+#
+
+ShapeshiftTransmog.Enable = 1
+ShapeshiftTransmog.NpcEntry = 190020
+ShapeshiftTransmog.NpcText = 601090
+ShapeshiftTransmog.ItemsPerPage = 15
+
+#
+###################################################################################################

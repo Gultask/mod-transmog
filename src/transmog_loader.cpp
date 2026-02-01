@@ -7,9 +7,17 @@
 void AddSC_Transmog();
 void AddSC_transmog_commandscript();
 
+// Shapeshift Transmog
+void AddSC_ShapeshiftTransmog();
+void AddSC_shapeshift_transmog_commandscript();
+
 // Add all
 void Addmod_transmogScripts()
 {
     AddSC_Transmog();
     AddSC_transmog_commandscript();
+
+    // Shapeshift Transmog
+    AddSC_ShapeshiftTransmog();
+    AddSC_shapeshift_transmog_commandscript();
 }
